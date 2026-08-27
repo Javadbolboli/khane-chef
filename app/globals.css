@@ -1,26 +1,52 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fffaf6;
+  --foreground: #2a1a12;
+
+  --color-brand-50: #fff3ed;
+  --color-brand-100: #ffe4d5;
+  --color-brand-200: #ffc4a8;
+  --color-brand-300: #ff9c70;
+  --color-brand-400: #fb7640;
+  --color-brand-500: #f2551f;
+  --color-brand-600: #e13d0f;
+  --color-brand-700: #ba2d0c;
+  --color-brand-800: #932711;
+  --color-brand-900: #772311;
+
+  --color-ink-900: #241209;
+  --color-cream: #fffaf6;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-brand-50: var(--color-brand-50);
+  --color-brand-100: var(--color-brand-100);
+  --color-brand-200: var(--color-brand-200);
+  --color-brand-300: var(--color-brand-300);
+  --color-brand-400: var(--color-brand-400);
+  --color-brand-500: var(--color-brand-500);
+  --color-brand-600: var(--color-brand-600);
+  --color-brand-700: var(--color-brand-700);
+  --color-brand-800: var(--color-brand-800);
+  --color-brand-900: var(--color-brand-900);
+  --color-ink-900: var(--color-ink-900);
+  --color-cream: var(--color-cream);
+
+  --font-sans: var(--font-vazirmatn);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-vazirmatn), Tahoma, sans-serif;
+}
+
+@layer utilities {
+  .num {
+    font-variant-numeric: tabular-nums;
+  }
 }
