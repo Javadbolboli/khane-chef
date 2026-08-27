@@ -5,7 +5,7 @@ export default function BlogPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
       <div className="mb-10 text-center">
-        <h1 className="text-3xl font-extrabold text-ink-900 sm:text-4xl">مجله خانه‌شف</h1>
+        <h1 className="text-3xl font-extrabold text-ink-900 sm:text-4xl">مجله شف خانه</h1>
         <p className="mx-auto mt-3 max-w-lg text-sm leading-8 text-ink-900/60">
           نکات آشپزی، داستان شف‌ها و ایده‌هایی برای بهترین مهمانی‌های شما.
         </p>

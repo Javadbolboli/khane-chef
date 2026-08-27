@@ -20,7 +20,7 @@ export default function Header() {
           <span className="grid h-9 w-9 place-items-center rounded-xl bg-brand-500 text-lg text-white">
             🍲
           </span>
-          <span className="text-lg font-extrabold text-ink-900">خانه‌شف</span>
+          <span className="text-lg font-extrabold text-ink-900">شف خانه</span>
         </Link>
 
         <nav className="hidden items-center gap-6 text-sm font-medium text-ink-900/80 md:flex">

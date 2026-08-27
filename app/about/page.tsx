@@ -10,9 +10,9 @@ export default function AboutPage() {
     <div>
       <section className="bg-brand-50 py-14 text-center">
         <div className="mx-auto max-w-3xl px-4 sm:px-6">
-          <h1 className="text-3xl font-extrabold text-ink-900 sm:text-4xl">درباره خانه‌شف</h1>
+          <h1 className="text-3xl font-extrabold text-ink-900 sm:text-4xl">درباره شف خانه</h1>
           <p className="mx-auto mt-4 max-w-xl text-sm leading-8 text-ink-900/70">
-            خانه‌شف با یک هدف ساده شروع شد: تجربه غذایی رستورانی را به آشپزخانه هر خانه‌ای در
+            شف خانه با یک هدف ساده شروع شد: تجربه غذایی رستورانی را به آشپزخانه هر خانه‌ای در
             ایران بیاوریم. ما بهترین شف‌های مستقل کشور را با افرادی که به‌دنبال یک تجربه
             غذایی خاص، شخصی و بدون دردسر هستند، وصل می‌کنیم.
           </p>
@@ -38,7 +38,7 @@ export default function AboutPage() {
             </p>
           </div>
           <div>
-            <h2 className="mb-2 text-lg font-bold text-ink-900">چرا خانه‌شف؟</h2>
+            <h2 className="mb-2 text-lg font-bold text-ink-900">چرا شف خانه؟</h2>
             <p className="text-sm leading-8 text-ink-900/70">
               تمام شف‌های ما پیش از پیوستن به پلتفرم بررسی می‌شوند و پرداخت شما تا پایان
               موفقیت‌آمیز رویداد نزد ما محفوظ می‌ماند.

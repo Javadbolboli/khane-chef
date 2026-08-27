@@ -19,7 +19,7 @@ export default async function BlogPostPage({
     <article className="mx-auto max-w-2xl px-4 py-14 sm:px-6">
       <nav className="mb-4 text-xs text-ink-900/50">
         <Link href="/blog" className="hover:text-brand-600">
-          مجله خانه‌شف
+          مجله شف خانه
         </Link>{" "}
         / <span>{post.title}</span>
       </nav>

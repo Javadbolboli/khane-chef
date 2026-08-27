@@ -3,7 +3,7 @@ import NewsletterForm from "./NewsletterForm";
 
 const columns = [
   {
-    title: "خانه‌شف",
+    title: "شف خانه",
     links: [
       { href: "/about", label: "درباره ما" },
       { href: "/how-it-works", label: "چطور کار می‌کند" },
@@ -13,7 +13,7 @@ const columns = [
     ],
   },
   {
-    title: "خانه‌شف در",
+    title: "شف خانه در",
     links: [
       { href: "/explore?city=تهران", label: "تهران" },
       { href: "/explore?city=اصفهان", label: "اصفهان" },
@@ -30,7 +30,7 @@ export default function Footer() {
         <div className="grid gap-10 border-b border-white/10 pb-10 md:grid-cols-[1.3fr_1fr_1fr_1.2fr]">
           <div>
             <h3 className="mb-3 text-lg font-bold text-white">
-              عضو خبرنامه خانه‌شف شوید
+              عضو خبرنامه شف خانه شوید
             </h3>
             <p className="mb-4 text-sm text-white/60">
               از منوهای جدید، تخفیف‌ها و پیشنهادهای ویژه شف‌ها باخبر شوید.
@@ -69,7 +69,7 @@ export default function Footer() {
         </div>
 
         <div className="flex flex-col items-center justify-between gap-3 pt-6 text-xs text-white/50 sm:flex-row">
-          <p>تمامی حقوق محفوظ است © خانه‌شف ۱۴۰۴</p>
+          <p>تمامی حقوق محفوظ است © شف خانه ۱۴۰۴</p>
           <p>این یک نمونه طراحی الهام‌گرفته از iKooK است و وابسته به آن نیست.</p>
         </div>
       </div>

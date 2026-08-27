@@ -17,7 +17,7 @@ export default function JoinPage() {
       <section className="bg-brand-50 py-14">
         <div className="mx-auto max-w-4xl px-4 text-center sm:px-6">
           <h1 className="text-3xl font-extrabold text-ink-900 sm:text-4xl">
-            به جمع شف‌های خانه‌شف بپیوندید
+            به جمع شف‌های شف خانه بپیوندید
           </h1>
           <p className="mx-auto mt-4 max-w-xl text-sm leading-8 text-ink-900/70">
             هزاران نفر به‌دنبال یک شف خصوصی برای مهمانی‌ها، رویدادهای شرکتی و شام‌های

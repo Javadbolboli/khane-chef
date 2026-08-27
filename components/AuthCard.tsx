@@ -18,7 +18,7 @@ export default function AuthCard({
             🍲
           </span>
           <h1 className="mt-3 text-xl font-extrabold text-ink-900">
-            {mode === "login" ? "ورود به خانه‌شف" : "ساخت حساب کاربری"}
+            {mode === "login" ? "ورود به شف خانه" : "ساخت حساب کاربری"}
           </h1>
           <p className="mt-1 text-sm text-ink-900/60">
             {mode === "login"

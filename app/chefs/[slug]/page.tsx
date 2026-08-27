@@ -80,7 +80,7 @@ export default async function ChefPage({
           <div className="mt-8 rounded-2xl border border-brand-100 bg-brand-50 p-5">
             <h3 className="mb-1 text-sm font-bold text-ink-900">🛡️ محافظت از وجه شما</h3>
             <p className="text-sm leading-7 text-ink-900/70">
-              مبلغ پرداختی شما تا پایان موفقیت‌آمیز رویداد نزد خانه‌شف نگهداری می‌شود و پس از
+              مبلغ پرداختی شما تا پایان موفقیت‌آمیز رویداد نزد شف خانه نگهداری می‌شود و پس از
               آن به شف پرداخت می‌شود.
             </p>
           </div>

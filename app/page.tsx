@@ -22,7 +22,7 @@ export default function Home() {
               همین امشب در خانه‌تان
             </h1>
             <p className="mt-4 max-w-md text-base leading-8 text-ink-900/70">
-              خانه‌شف شما را به بهترین شف‌های خصوصی کشور وصل می‌کند؛ برای یک شام دونفره،
+              شف خانه شما را به بهترین شف‌های خصوصی کشور وصل می‌کند؛ برای یک شام دونفره،
               جشن تولد، مهمانی بزرگ یا رویداد شرکتی.
             </p>
           </div>
@@ -75,7 +75,7 @@ export default function Home() {
         <div className="grid gap-5 sm:grid-cols-3">
           {[
             { icon: "🔍", title: "شف و منو را انتخاب کنید", text: "از میان ده‌ها شف و منوی متنوع، گزینه دلخواه خود را پیدا کنید." },
-            { icon: "💳", title: "پرداخت امن", text: "پرداخت شما تا پایان موفقیت‌آمیز رویداد نزد خانه‌شف محفوظ می‌ماند." },
+            { icon: "💳", title: "پرداخت امن", text: "پرداخت شما تا پایان موفقیت‌آمیز رویداد نزد شف خانه محفوظ می‌ماند." },
             { icon: "🎉", title: "لذت ببرید", text: "شف در روز و ساعت مقرر می‌آید و تجربه‌ای بی‌نظیر می‌سازد." },
           ].map((step) => (
             <div key={step.title} className="rounded-2xl border border-brand-100 bg-white p-6">
@@ -106,7 +106,7 @@ export default function Home() {
 
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
         <div className="mb-6 flex items-end justify-between">
-          <h2 className="text-xl font-extrabold text-ink-900">مجله خانه‌شف</h2>
+          <h2 className="text-xl font-extrabold text-ink-900">مجله شف خانه</h2>
           <Link href="/blog" className="text-sm font-semibold text-brand-600">
             مشاهده همه ←
           </Link>
@@ -121,7 +121,7 @@ export default function Home() {
       <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
         <div className="rounded-3xl bg-ink-900 px-6 py-10 text-center text-white sm:px-14">
           <h2 className="text-xl font-extrabold sm:text-2xl">
-            شف هستید؟ به خانه‌شف بپیوندید
+            شف هستید؟ به شف خانه بپیوندید
           </h2>
           <p className="mx-auto mt-2 max-w-md text-sm text-white/60">
             مهارت آشپزی خود را به درآمد تبدیل کنید و با هزاران مشتری در سراسر ایران در ارتباط باشید.
